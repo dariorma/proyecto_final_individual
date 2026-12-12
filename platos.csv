@@ -1,0 +1,56 @@
+nombre,precio,calorias,proteinas,fibra,categoria,ingrediente_principal
+Pollo al horno con patatas,3.20,650,42,4,carne,pollo
+Pechuga a la plancha con ensalada,3.00,480,45,3,carne,pollo
+Pollo al curry con arroz,3.60,720,38,3,carne,pollo
+Muslos de pollo asados,2.40,600,35,2,carne,pollo
+Pollo con verduras salteadas,3.40,520,40,6,carne,pollo
+Wrap de pollo,2.80,560,30,4,carne,pollo
+Arroz con pollo,2.90,680,34,3,arroz,pollo
+Ternera guisada con patatas,5.20,720,40,4,carne,ternera
+Hamburguesa de ternera casera,4.50,780,35,3,carne,ternera
+Filete de ternera con pimientos,6.00,600,45,3,carne,ternera
+Albondigas en salsa,3.80,680,32,4,carne,ternera
+Lomo de cerdo con pure,3.90,700,38,3,carne,cerdo
+Costillas al horno,4.60,900,34,1,carne,cerdo
+Pavo en salsa con arroz,3.50,640,40,3,carne,pavo
+Burger de pavo con ensalada,3.10,520,34,4,carne,pavo
+Merluza al horno con verduras,4.80,420,36,4,pescado,merluza
+Sopa de pescado,3.30,380,28,3,pescado,merluza
+Salmon a la plancha con arroz,6.20,640,38,2,pescado,salmon
+Atun con tomate y arroz,2.50,560,32,3,pescado,atun
+Ensalada de pasta con atun,2.20,580,24,5,pasta,atun
+Bacalao con garbanzos,5.50,540,38,10,pescado,bacalao
+Sardinas asadas con ensalada,3.00,450,30,3,pescado,sardina
+Boquerones con patatas,2.80,560,28,3,pescado,boquerones
+Lentejas estofadas,1.80,520,26,16,legumbres,lentejas
+Lentejas con chorizo,2.60,640,28,14,legumbres,lentejas
+Ensalada de lentejas,1.70,420,22,13,legumbres,lentejas
+Garbanzos con espinacas,2.00,500,24,14,legumbres,garbanzos
+Hummus con crudites y pan pita,2.20,430,16,12,legumbres,garbanzos
+Cocido madrileno,4.20,880,38,12,legumbres,garbanzos
+Alubias blancas con verduras,1.90,480,25,15,legumbres,alubias
+Chili sin carne,2.40,560,24,15,legumbres,alubias
+Fabada,3.40,820,30,13,legumbres,alubias
+Espaguetis a la boloñesa,2.80,780,30,6,pasta,pasta
+Macarrones con tomate y atun,2.30,690,28,5,pasta,pasta
+Pasta integral con verduras,2.00,600,20,10,pasta,pasta
+Arroz con verduras,1.60,540,14,6,arroz,arroz
+Arroz tres delicias,1.80,580,16,4,arroz,arroz
+Paella de verduras,2.60,620,18,7,arroz,arroz
+Tortilla de patatas,1.60,520,18,3,huevo,huevo
+Revuelto de champinones,1.70,380,20,3,huevo,huevo
+Huevos rotos con jamon,3.00,720,28,3,huevo,huevo
+Tortilla francesa con ensalada,1.40,360,18,3,huevo,huevo
+Shakshuka,2.20,450,22,6,huevo,huevo
+Crema de calabaza,1.30,280,6,5,verdura,calabaza
+Gazpacho con tostada,1.20,260,6,4,verdura,tomate
+Pisto con huevo,2.00,410,16,7,verdura,tomate
+Berenjenas rellenas,2.70,480,20,8,verdura,berenjena
+Menestra de verduras,2.10,350,12,9,verdura,verduras
+Calabacin relleno,2.50,430,22,6,verdura,calabacin
+Tofu salteado con arroz,2.80,540,26,5,vegetariano,tofu
+Hamburguesa vegetal con ensalada,3.20,500,20,7,vegetariano,soja
+Curry de garbanzos y coco,2.60,600,18,12,vegetariano,garbanzos
+Falafel con ensalada,2.70,550,20,11,vegetariano,garbanzos
+Quinoa con verduras,3.10,480,16,8,vegetariano,quinoa
+Pizza casera de verduras,2.90,760,24,6,vegetariano,harina

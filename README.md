@@ -1,33 +1,31 @@
-# Planificador de menu semanal economico
+# Planificador de menú semanal económico
 
 Proyecto de Estructura de Datos y Algoritmos. Dado un presupuesto semanal y un
-catalogo de platos (`platos.csv`), genera un menu de 7 dias (comida y cena)
-que maximiza la puntuacion nutricional sin pasarse del presupuesto y sin
-repetir ingrediente principal en franjas consecutivas.
+catálogo de platos (`platos.csv`), genera un menú de 7 días (comida y cena) que
+maximiza la puntuación nutricional sin pasarse del presupuesto.
+
+## Reglas del menú
+1. Dos franjas seguidas no pueden tener el mismo ingrediente principal.
+2. En un mismo día, comida y cena son de categoría distinta (así hay variedad:
+   no se puede comer pollo al curry y cenar pavo al curry).
+3. Las calorías de cada día están entre 1000 y 1900.
 
 ## Algoritmos
-| Fase | Algoritmo | Fichero | Coste |
+| Fase | Algoritmo | Función | Coste |
 |---|---|---|---|
-| 0 | Greedy (puntuacion/precio) - linea base | `greedy.py` | O(n log n) |
-| 1 | Mochila 0/1 con exactamente k objetos (prog. dinamica) | `knapsack.py` | O(n·k·B) |
-| 2 | Backtracking con poda | `scheduler.py` | O(m!) peor caso, m = 14 |
+| 0 | Greedy (puntos/precio), línea base | `greedy` | O(n log n) |
+| 1 | Mochila 0/1 con exactamente k platos (prog. dinámica) | `mochila` | O(n·k·B) |
+| 2 | Backtracking con poda | `planificar` | O(m!) en el peor caso, m = 14 |
 
 ## Uso
 ```bash
-python main.py --presupuesto 40     # genera el menu semanal
-python benchmark.py                 # tablas de eficiencia y graficas en docs/
+python main.py        # menú interactivo
+python benchmark.py   # tablas de eficiencia (y gráficas en docs/ si hay matplotlib)
 ```
-Requisitos: Python 3.10+ (matplotlib solo para las graficas: `pip install matplotlib`).
+Necesita Python 3.8+. `matplotlib` solo hace falta para las gráficas.
 
 ## Archivos
-| Archivo | Contenido |
-|---|---|
-| `main.py` | Programa principal (linea de comandos) |
-| `dataset.py` | Carga del CSV y clase `Plato` |
-| `scoring.py` | Funcion de puntuacion nutricional |
-| `greedy.py` | Algoritmo voraz (linea base) |
-| `knapsack.py` | Mochila con programacion dinamica |
-| `scheduler.py` | Backtracking con poda |
-| `benchmark.py` | Experimentos de eficiencia |
-| `platos.csv` | Catalogo de 55 platos |
-| `docs/` | Graficas para la memoria |
+- `main.py`: programa principal (menú por consola)
+- `algoritmos.py`: carga del CSV, greedy, mochila y backtracking
+- `benchmark.py`: experimentos de eficiencia
+- `platos.csv`: catálogo de 55 platos

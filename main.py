@@ -5,8 +5,8 @@ import time
 from algoritmos import cargar_platos, greedy, mochila, planificar
 
 DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
-K = 14                      # platos a elegir: 7 días x (comida + cena)
-LIMITE_NODOS = 200_000      # corta el backtracking si tarda demasiado
+K = 14                    
+LIMITE_NODOS = 200_000      
 CSV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "platos.csv")
 
 
@@ -33,8 +33,7 @@ def generar(platos, presupuesto):
             print(f"Menú encontrado ({nodos} nodos explorados)")
             mostrar_menu(menu)
             return
-        # No hay forma de ordenar estos platos: quitamos el de menos puntos
-        # de la categoría más repetida y volvemos a lanzar la mochila.
+    
         categorias = [p["categoria"] for p in elegidos]
         repetida = max(set(categorias), key=categorias.count)
         peor = min((p for p in elegidos if p["categoria"] == repetida), key=lambda p: p["puntos"])
@@ -67,7 +66,7 @@ def main():
     presupuesto = 40.0
 
     while True:
-        print(f"\n=== Menú semanal económico (presupuesto: {presupuesto:.2f} €) ===")
+        print(f"\nMenú semanal económico (presupuesto: {presupuesto:.2f} €)")
         print("1. Generar menú semanal")
         print("2. Cambiar presupuesto")
         print("3. Comparar voraz y mochila")

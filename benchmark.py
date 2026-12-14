@@ -1,4 +1,3 @@
-"""Experimentos de eficiencia.  Uso: python benchmark.py  (las gráficas necesitan matplotlib)"""
 import random
 import time
 
@@ -8,7 +7,6 @@ random.seed(1)
 
 
 def platos_aleatorios(n):
-    """Catálogo inventado de n platos para probar con tamaños grandes."""
     platos = []
     for i in range(n):
         precio = round(random.uniform(1.2, 6.0), 1)
@@ -39,7 +37,7 @@ def greedy_vs_mochila():
 
 
 def con_y_sin_poda():
-    print("\n== Backtracking con y sin poda (nodos hasta la primera solución) ==")
+    print("\nBacktracking con y sin poda (nodos hasta la primera solución)")
     print("(caso difícil: la mitad de los platos son de carne y están al principio)")
     print(f"{'platos':>7}{'con poda':>12}{'sin poda':>12}")
     platos = cargar_platos("platos.csv")

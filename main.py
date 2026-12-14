@@ -60,32 +60,27 @@ def comparar(platos, presupuesto):
           f"{sum(p['precio'] for p in m):>11.2f}{t_mochila * 1000:>13.2f}")
 
 
-def main():
-    platos = cargar_platos(CSV)
-    presupuesto = 40.0
+platos = cargar_platos(CSV)
+presupuesto = 40.0
 
-    while True:
-        print(f"\nMenú semanal económico (presupuesto: {presupuesto:.2f} €)")
-        print("1. Generar menú semanal")
-        print("2. Cambiar presupuesto")
-        print("3. Comparar voraz y mochila")
-        print("0. Salir")
-        opcion = input("Elige una opción: ").strip()
+while True:
+    print(f"\nMenú semanal económico (presupuesto: {presupuesto:.2f} €)")
+    print("1. Generar menú semanal")
+    print("2. Cambiar presupuesto")
+    print("3. Comparar voraz y mochila")
+    print("0. Salir")
+    opcion = input("Elige una opción: ").strip()
 
-        if opcion == "1":
-            generar(platos, presupuesto)
-        elif opcion == "2":
-            try:
-                presupuesto = float(input("Nuevo presupuesto en €: ").replace(",", "."))
-            except ValueError:
-                print("Escribe un número.")
-        elif opcion == "3":
-            comparar(platos, presupuesto)
-        elif opcion == "0":
-            break
-        else:
-            print("Opción no válida.")
-
-
-if __name__ == "__main__":
-    main()
+    if opcion == "1":
+        generar(platos, presupuesto)
+    elif opcion == "2":
+        try:
+            presupuesto = float(input("Nuevo presupuesto en €: ").replace(",", "."))
+        except ValueError:
+            print("Escribe un número.")
+    elif opcion == "3":
+        comparar(platos, presupuesto)
+    elif opcion == "0":
+        break
+    else:
+        print("Opción no válida.")

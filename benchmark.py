@@ -18,11 +18,11 @@ def platos_aleatorios(n):
 def tiempo(funcion, *args, **kwargs):
     t = time.perf_counter()
     resultado = funcion(*args, **kwargs)
-    return resultado, (time.perf_counter() - t) * 1000    # milisegundos
+    return resultado, (time.perf_counter() - t) * 1000  
 
 
 def greedy_vs_mochila():
-    print("== Greedy vs mochila (presupuesto 40 €, 14 platos) ==")
+    print("Greedy vs mochila (presupuesto 40 €, 14 platos)")
     print(f"{'n':>5}{'t greedy':>11}{'t mochila':>11}{'pts greedy':>12}{'pts mochila':>13}")
     filas = []
     for n in (30, 60, 120, 240):

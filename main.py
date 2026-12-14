@@ -1,4 +1,3 @@
-"""Planificador de menú semanal económico.  Uso: python main.py"""
 import os
 import time
 

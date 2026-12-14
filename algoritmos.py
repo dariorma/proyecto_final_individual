@@ -65,10 +65,6 @@ def mochila(platos, presupuesto, k):
 
 # Backtracking
 def se_puede_poner(menu, plato, cal_min, cal_max):
-    """Comprueba si `plato` puede ir en la siguiente franja del menú.
-
-    Franjas: 0 = comida del día 1, 1 = cena del día 1, 2 = comida del día 2...
-    """
     if menu and menu[-1]["ingrediente"] == plato["ingrediente"]:
         return False                                  
     if len(menu) % 2 == 1:                            
@@ -82,7 +78,6 @@ def se_puede_poner(menu, plato, cal_min, cal_max):
 
 
 def menu_valido(menu, cal_min, cal_max):
-    """Comprueba un menú completo (solo se usa en la versión sin poda)."""
     return all(se_puede_poner(menu[:i], menu[i], cal_min, cal_max) for i in range(len(menu)))
 
 

@@ -17,7 +17,7 @@ def cargar_platos(ruta):
     return platos
 
 
-# Greedy
+# Voraz
 def greedy(platos, presupuesto, k):
     B = round(presupuesto * 10)
     ordenados = sorted(platos, key=lambda p: p["puntos"] / p["coste"], reverse=True)
